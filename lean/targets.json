@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-210140-6678-MeynielCopNumberSquareRootBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "dcce039474895a6b2c133ce13bf9a9adc1fdb56739796ebed1b193896a2c0c7c",
+      "source": {
+        "revision": "752fbf090a3ced6c1f11f25db084d281da1f697f",
+        "path": "README.md",
+        "sha256": "53244577235089e867550a0d08524c50f65c0980ad3d932a1111ce888279910a",
+        "authors": [
+          "Henri Meyniel"
+        ],
+        "locator": "Baird and Bonato, Journal of Combinatorics 3 (2012), section 1.1, p. 226, equation (1). Game rules on pp. 225–226 and graph conventions on p. 228.",
+        "prior_credit": "Henri Meyniel communicated the conjecture to Peter Frankl in 1985. Frankl recorded it and obtained an earlier general upper bound. William Baird and Anthony Bonato recorded the attribution and standard formulation. Joshua Erde proved a general upper bound with a three-quarters power and logarithmic factors. Jesse Geneson reported a general bound whose exponent tends to two thirds. Both later bounds resolve the weak conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a finite connected graph $G$, let $c(G)$ be the least number of cops who can force capture. Does there exist an absolute constant $C>0$ such that every such graph with $n$ vertices satisfies the following inequality?\n\n$$c(G)\\le C\\sqrt{n}$$",
+          "title": "Meyniel’s conjecture on the cop number",
+          "value": "This would determine the order of growth of the largest cop number of a connected graph, matching the known square-root lower bound up to a constant factor. The formalization fixes the order of play and the uniformity of the bound."
+        },
+        "zh": {
+          "statement": "对有限连通图 $G$，设 $c(G)$ 为能保证抓获小偷的最少警察人数。是否存在一个绝对常数 $C>0$，使每个有 $n$ 个顶点的这类图都满足下列不等式？\n\n$$c(G)\\le C\\sqrt{n}$$",
+          "title": "关于警察数的 Meyniel 猜想",
+          "value": "猜想若成立，将确定连通图最大警察数的增长阶，与已知的平方根阶下界相差一个常数因子。形式化固定了双方的行动次序以及上界常数须对所有图统一的要求。"
+        }
+      }
+    }
+  }
 }
